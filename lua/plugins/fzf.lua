@@ -13,6 +13,15 @@ return {
   {
     "ibhagwan/fzf-lua",
     opts = {
+      buffers = {
+        keymap = {
+          fzf = {
+            -- Tab navigates buffers without marking them for multi-selection.
+            ["tab"] = "down",
+            ["shift-tab"] = "up",
+          },
+        },
+      },
       files = { line_query = line_query },
       oldfiles = { line_query = line_query },
       git = { files = { line_query = line_query } },
